@@ -250,7 +250,10 @@ org.codeaurora.internal
 qcom.fmradio
 
 # Xiaomi stuffs
-com.xiaomi.ims
+com\.xiaomi\..*
+
+# Camera2 Extension
+com.camera.camera2.extensions
 
 ###################################################
 # IFAA Manager used for Alipay and/or WeChat payment
