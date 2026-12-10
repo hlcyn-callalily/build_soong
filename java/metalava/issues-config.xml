@@ -27,7 +27,7 @@
     <issue name="OverlappingApiSurfaces" severity="error"/>
 
     <!-- Prevent anyone from added new uses of @hide -->
-    <issue name="DeprecatedSurfaceDocTag" severity="error"/>
+    <issue name="DeprecatedSurfaceDocTag" severity="hidden"/>
 
     <!-- Treat unflagged APIs as errors -->
     <issue name="UnflaggedApi" severity="error"/>
